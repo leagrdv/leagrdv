@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;1,300&family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/css">
+      body {
+        margin: 0;
+        font-family: "Cormorant", serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        display: flex;
+        min-height: 100vh;
+        align-items: flex-end;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 1.5rem;
+        box-sizing: border-box;
+        background-color: #eef0d3;
+        color: #53542c;
+      }
+
+      a {
+        color: #15170f;
+        position: relative;
+        text-decoration: none;
+
+        &::before {
+          content: "";
+          opacity: 0;
+          position: absolute;
+          height: 2px;
+          width: 100%;
+          left: 0;
+          bottom: 0.5rem;
+          background-color: #15170f;
+        }
+
+        &::after {
+          content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewBox='0 0 23 23' fill='none'%3E%3Cpath d='M21.4395 0C22.4268 0.0125122 22.4395 0 22.4395 0V11C22.4395 11 21.9916 10.9998 21.4395 11C20.8872 11 20.4268 11.0125 20.4268 11.0125L20.4395 3.41406L1.41406 22.4395L0 21.0254L19.0254 2L11.4268 2.01251C11.4268 2.01251 11.4395 2 11.4395 1C11.4395 0 11.4268 0.0125122 11.4268 0.0125122L21.4395 0Z' fill='%2315170f'/%3E%3C/svg%3E");
+          position: absolute;
+        }
+
+        &:hover {
+          &::before {
+            opacity: 1;
+          }
+        }
+      }
+
+      .intro {
+        max-width: 80vw;
+        align-self: flex-start;
+        font-size: 2rem;
+        margin: 0;
+
+        a {
+          padding-right: 1.8rem;
+
+          &::after {
+            transform: scale(0.75);
+            top: 0;
+            right: 0;
+          }
+        }
+      }
+
+      @media screen and (min-width: 600px) {
+        body {
+          padding: 3rem;
+        }
+
+        .intro {
+          font-size: 2.5em;
+        }
+      }
+
+      @media screen and (min-width: 772px) {
+        .intro {
+          font-size: 3em;
+          max-width: 65vw;
+        }
+      }
+
+      .links {
+        font-family: "Inclusive Sans", sans-serif;
+        text-transform: uppercase;
+
+        a {
+          padding-right: 1.25rem;
+          margin-right: 0.75rem;
+
+          &::after {
+            transform: scale(0.45);
+            top: -0.25rem;
+            right: -0.25rem;
+          }
+
+          &::before {
+            height: 1px;
+            bottom: 0;
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="links">
+      <a
+        target="_blank"
+        href="https://www.linkedin.com/in/leagardavaud/?locale=en-US"
+        >Linkedin</a
+      >
+      <a target="_blank" href="mailto:lea.gardavaud@gmail.com">Email</a>
+    </div>
+    <p class="intro">
+      Hi, I’m Lea Gardavaud, a front-end engineer from Switzerland, now living
+      in Sydney, Australia. I’ve spent the past 10 years building websites and
+      web applications for a range of clients. Most recently, I was part of the
+      <a target="_blank" href="https://design-system.post.ch/">design system</a>
+      team at <a target="_blank" href="https://www.post.ch/">Swiss Post</a>,
+      working on accessible web components and the tools behind them.
+    </p>
+  </body>
+</html>
